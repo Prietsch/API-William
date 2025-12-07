@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DASHBOARD</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <header>
+        <h1>DEV<span>_PORTAL</span></h1>
+        <nav>
+            <a href="index.html">/// Consultar CNPJ</a>
+            <a href="page2.html">/// Dashboard</a>
+        </nav>
+    </header>
+
+    <main>
+        <div class="grid-container">
+            
+            <article class="api-card">
+                <div>
+                    <h3>AUDIO_PLAYER</h3>
+                    <div style="margin-top: 10px;"><span class="badge">iTunes_API</span></div>
+                </div>
+                <div id="itunesContent" class="api-content">
+                    <p class="loading">SINCRONIZANDO...</p>
+                </div>
+            </article>
+
+            <article class="api-card">
+                <div>
+                    <h3>STEAM_DEALS</h3>
+                    <div style="margin-top: 10px;"><span class="badge">CHEAPSHARK_API</span></div>
+                </div>
+                <div id="gameContent" class="api-content">
+                    <p class="loading">BUSCANDO DADOS...</p>
+                </div>
+            </article>
+
+            <article class="api-card">
+                <div>
+                    <h3>MOVIE_DB</h3>
+                    <div style="margin-top: 10px;"><span class="badge">GHIBLI_API</span></div>
+                </div>
+                <div id="movieContent" class="api-content">
+                    <p class="loading">ACESSANDO ARQUIVO...</p>
+                </div>
+            </article>
+
+        </div>
+    </main>
+
+    <footer>
+        <p>SYSTEM LOADED. DEVELOPMENT BUILD 2025.</p>
+    </footer>
+
+</body>
+</html>

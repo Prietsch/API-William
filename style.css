@@ -1,0 +1,132 @@
+/* --- VARIÁVEIS (TEMA INDUSTRIAL/GAMER) --- */
+:root {
+    --bg-color: #121212;       /* Preto Fundo */
+    --card-bg: #1e1e1e;        /* Cinza Chumbo */
+    --primary: #d32f2f;        /* Vermelho Agressivo */
+    --primary-hover: #b71c1c;  /* Vermelho Escuro */
+    --text-main: #e0e0e0;      /* Cinza Claro */
+    --text-muted: #9e9e9e;     /* Cinza Médio */
+    --border: #333333;         /* Bordas Sutis */
+    --radius: 2px;             /* Quase quadrado (nada redondo) */
+}
+
+* { box-sizing: border-box; }
+
+body {
+    font-family: 'Segoe UI', 'Roboto', Helvetica, sans-serif; /* Fonte robusta */
+    background-color: var(--bg-color);
+    color: var(--text-main);
+    margin: 0; padding: 0;
+    display: flex; flex-direction: column; min-height: 100vh;
+}
+
+/* HEADER ROBUSTO */
+header {
+    background-color: #000000;
+    padding: 20px 40px;
+    display: flex; justify-content: space-between; align-items: center;
+    border-bottom: 3px solid var(--primary); /* Linha vermelha grossa */
+}
+
+header h1 { 
+    margin: 0; font-size: 1.5rem; 
+    font-weight: 900; color: #fff; 
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+header h1 span { color: var(--primary); }
+
+/* MENU (NAV) */
+nav a {
+    color: var(--text-muted); text-decoration: none;
+    font-weight: 700; margin-left: 20px;
+    font-size: 0.9rem; transition: 0.2s;
+    text-transform: uppercase;
+    border: 1px solid transparent;
+    padding: 8px 16px;
+}
+nav a:hover { 
+    color: #fff; 
+    border: 1px solid var(--primary); /* Borda ao passar o mouse */
+    background: rgba(211, 47, 47, 0.1);
+}
+
+/* MAIN */
+main { flex: 1; padding: 50px 20px; max-width: 1100px; margin: 0 auto; width: 100%; }
+
+/* CARDS AGRESSIVOS */
+.card, .api-card {
+    background-color: var(--card-bg);
+    border-radius: var(--radius);
+    padding: 30px;
+    border: 1px solid var(--border);
+    border-left: 5px solid var(--primary); /* Detalhe lateral vermelho */
+    box-shadow: 0 4px 10px rgba(0,0,0,0.5);
+    transition: transform 0.2s;
+}
+
+.api-card { 
+    display: flex; flex-direction: column; justify-content: space-between; 
+    height: 420px; text-align: center; 
+}
+
+.card:hover, .api-card:hover { transform: translateY(-5px); border-color: #555; }
+
+h2, h3 { 
+    color: #fff; margin-top: 0; 
+    font-weight: 800; text-transform: uppercase; letter-spacing: 0.5px;
+}
+
+/* INPUTS ESTILO TERMINAL */
+input {
+    width: 100%; padding: 15px; margin-bottom: 15px;
+    background: #000; border: 1px solid #444; color: var(--primary);
+    border-radius: var(--radius); outline: none; font-size: 1.1rem; 
+    font-family: 'Courier New', monospace; /* Fonte de código */
+}
+input:focus { border-color: var(--primary); }
+
+button {
+    width: 100%; padding: 15px;
+    background: var(--primary); color: #fff; font-weight: 800;
+    border: none; border-radius: var(--radius); cursor: pointer;
+    font-size: 1rem; text-transform: uppercase; letter-spacing: 1px;
+    transition: 0.2s;
+}
+button:hover { background-color: var(--primary-hover); }
+
+/* UTILITÁRIOS */
+.badge { 
+    background: #333; color: #fff; 
+    padding: 5px 10px; border-radius: 2px; 
+    font-size: 0.7rem; font-weight: bold; text-transform: uppercase;
+    border: 1px solid #555;
+}
+
+.api-content { flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; overflow: hidden; }
+
+.error-msg { color: #ff5252; margin-top: 15px; font-weight: bold; font-family: monospace; }
+
+/* Imagens */
+img.content-img {
+    width: 100%; height: 180px; object-fit: cover;
+    border: 2px solid #333; margin-bottom: 15px;
+    filter: grayscale(20%); /* Desaturação para ficar mais sério */
+    transition: filter 0.3s;
+}
+.api-card:hover img.content-img { filter: grayscale(0%); border-color: var(--primary); }
+
+footer { 
+    text-align: center; padding: 30px; 
+    background: #000; border-top: 1px solid #333; 
+    color: #555; font-size: 0.8rem; margin-top: 40px; text-transform: uppercase;
+}
+
+/* GRID */
+.grid-container { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 25px; }
+
+/* Player de Audio */
+audio { 
+    height: 30px; width: 100%; 
+    filter: invert(100%); /* Deixa o player escuro */
+}

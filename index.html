@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SISTEMA V.1</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <header>
+        <h1>DEV<span>_PORTAL</span></h1>
+        <nav>
+            <a href="index.html">/// Consultar CNPJ</a>
+            <a href="page2.html">/// Dashboard</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="card" style="max-width: 550px; margin: 0 auto;">
+            <div style="text-align: right; margin-bottom: 10px;">
+                <span class="badge">API: BRASIL_API</span>
+            </div>
+            <h2>CONSULTA CORPORATIVA</h2>
+            
+            <p style="color: var(--text-muted); margin-bottom: 25px;">
+                INSIRA O CÓDIGO CNPJ PARA ACESSO AOS DADOS CADASTRAIS.
+            </p>
+            
+            <label for="cnpjInput" style="display:none">CNPJ</label>
+            <input type="text" id="cnpjInput" placeholder="00.000.000/0001-91" maxlength="18">
+            
+            <button onclick="consultarCNPJ()">EXECUTAR BUSCA</button>
+            
+            <p id="msgErro" class="error-msg" style="display:none;"></p>
+            <div id="resultadoCNPJ"></div>
+        </section>
+    </main>
+
+    <footer>
+        <p>SYSTEM LOADED. DEVELOPMENT BUILD 2025.</p>
+    </footer>
+
+</body>
+</html>
